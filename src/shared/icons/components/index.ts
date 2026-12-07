@@ -1,3 +1,4 @@
+export * from "./arrow-right.icon";
 export * from "./circle-icon";
 export * from "./cube-transparent.icon";
 export * from "./exclamation-circle.icon";
